@@ -4,11 +4,11 @@ public class Principal {
 
         Livro hp = new Livro(
                 "Harry Potter e o Prisioneiro de Askaban",
-                "JK",
+                "JK Rowlings",
                 220,
                 "Ficção"
         );
 
-        System.out.println(hp.getCriacao());
+        System.out.println(hp);
     }
 }

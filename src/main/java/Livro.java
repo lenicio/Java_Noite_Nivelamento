@@ -24,6 +24,10 @@ public class Livro {
             throw new IllegalArgumentException("qtdPaginas deve ser maior que 0");
         }
 
+        if (!autor.contains(" ")) {
+            throw new IllegalArgumentException("autor deve ter nome e sobrenome");
+        }
+
         this.titulo = titulo;
         this.autor = autor;
         this.qtdPaginas = qtdPaginas;
@@ -43,6 +47,9 @@ public class Livro {
     }
 
     public void setAutor(String autor) {
+        if (!autor.contains(" ")) {
+            throw new IllegalArgumentException("autor deve ter nome e sobrenome");
+        }
         this.autor = autor;
     }
 
